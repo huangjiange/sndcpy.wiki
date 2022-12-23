@@ -1,4 +1,4 @@
-Change the application id with new one in app/build.gradle and rebuild a new apk with the new application id.
+Change the application id with a new one in app/build.gradle and rebuild a new apk with the new application id.
 
 Config the sndcpy shell file with new application id such as SNDCPY_APK and adb commands.
 Check:
