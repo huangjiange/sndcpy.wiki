@@ -1,12 +1,12 @@
 Change the application id with a new one in app/build.gradle and rebuild a new apk with the new application id.
 
-diff --git a/app/build.gradle b/app/build.gradle
+        diff --git a/app/build.gradle b/app/build.gradle
 
         applicationId "com.rom1v.sndcpy"
 
         applicationId "com.rom1v.sndcpyRename"
 
-diff --git a/build.gradle b/build.gradle
+        diff --git a/build.gradle b/build.gradle
 
         classpath 'com.android.tools.build:gradle:7.0.2'
 
