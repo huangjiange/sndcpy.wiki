@@ -12,6 +12,12 @@ Change the application id with a new one in app/build.gradle and rebuild a new a
 
         classpath 'com.android.tools.build:gradle:4.1.2'
 
+Change the default apk name:
+`
+defaultConfig {
+        archivesBaseName = "sndcpy-${applicationId}"
+}
+`
 
 Config the sndcpy shell file with new application id such as SNDCPY_APK and adb commands.
 Check:
